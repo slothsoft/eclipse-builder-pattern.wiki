@@ -55,7 +55,7 @@ And when it's opened, it looks a lot like the regular getter / setter dialog, ju
 
 # Change Log
 
-**[Features 1.0.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1)**
+**[Features 1.0.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1)**
 
   - ignores static fields (because that would be silly)
   - button to select all builder setters by default
@@ -66,25 +66,25 @@ And when it's opened, it looks a lot like the regular getter / setter dialog, ju
   - comment generation
   - builder methods use the setter if present, else they'll set the field manually 
 
-**[Features 1.0.1](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1)**
+**[Features 1.0.1](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1)**
 
   - parameter names start with "new" ("newFirstName" instead of "firstName")
   - fields are preselected like in the getter / setter dialog
   
-**[Features 1.0.2](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1)**
+**[Features 1.0.2](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1)**
 
   - some various bugfixes
   - configurable key binding (`CTRL + ALT + B` on default)
   
-**[Features 1.0.3](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1)**
+**[Features 1.0.3](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1)**
 
   - no idea
   
-**[Features 1.0.4](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1)**
+**[Features 1.0.4](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1)**
 
   - made it work with Eclipse Oxygen
   
-**[Features 1.1.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/2)**
+**[Features 1.1.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/2?closed=1)**
 
   - new repository
   - ["spring cleaning"](https://github.com/users/slothsoft/projects/1)
