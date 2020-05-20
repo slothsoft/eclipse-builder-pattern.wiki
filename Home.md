@@ -89,3 +89,7 @@ And when it's opened, it looks a lot like the regular getter / setter dialog, ju
   - new repository
   - ["spring cleaning"](https://github.com/users/slothsoft/projects/1)
   - made it work with Eclipse 2018-09
+
+**[Features 1.2.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/3?closed=1)**
+
+  - made it work with Eclipse 2018-12
