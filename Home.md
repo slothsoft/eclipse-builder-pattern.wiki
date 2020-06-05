@@ -91,6 +91,7 @@ And when it's opened, it looks a lot like the regular getter / setter dialog, ju
   - made it work with Eclipse 2018-09
   
 **[Features 1.2.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/3?closed=1)**
+
   - made it work with Eclipse 2018-12
     
 **[Features 1.2.1](https://github.com/slothsoft/eclipse-builder-pattern/milestone/4?closed=1)**
