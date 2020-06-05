@@ -2,7 +2,7 @@
 
 A small plug-in that helps you create not only getters and setters, but fluent methods, too. Works very similar (and is actually based on) the getter / setter dialog in the Eclipse JDT.
 
-We call these methods "builder pattern" at work, because [Builders](https://en.wikipedia.org/wiki/Builder_pattern) where the first classes that used these methods.
+We call these methods "builder pattern" at work, because [Builders](https://en.wikipedia.org/wiki/Builder_pattern) were the first classes that used these methods.
 
 In case you don't know about the fluent API, or maybe you do know it, but it has a different name for you, too - this is an example:
 
@@ -37,7 +37,7 @@ Person person2 = new Person().firstName("Asami").lastName("Sato").age(22);
 Person person3 = new Person().firstName("Tenzin");
 ```
 
-(In my company, we would have created three constructors for this use case. And that's bad. Just think about what happens if we add another field or two. We had classes with 30 or mor constructors, complete with different default values for the fields not filled.)
+(In my company, we would have created three constructors for these use cases. And that's bad. Just think about what happens if we add another field or two. We had classes with 30 or more constructors, that even had different default values for the fields not filled.)
 
 So lately I started using fluent API more and more, and it's really hard to create all these methods, and since I have to do it by hand, it's error prone. I'm a perfectionist, but I do have the attention span of a cookie.
 
@@ -89,3 +89,9 @@ And when it's opened, it looks a lot like the regular getter / setter dialog, ju
   - new repository
   - ["spring cleaning"](https://github.com/users/slothsoft/projects/1)
   - made it work with Eclipse 2018-09
+  
+**[Features 1.2.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/3?closed=1)**
+  - made it work with Eclipse 2018-12
+    
+**[Features 1.2.1](https://github.com/slothsoft/eclipse-builder-pattern/milestone/4?closed=1)**
+  - added license to feature
